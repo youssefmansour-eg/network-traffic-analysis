@@ -16,13 +16,20 @@ Everything below comes from the captures. The numbers are produced by
 
 | | Case 1 | Case 2 |
 |---|---|---|
-| Published as | Snake KeyLogger (VIP Recovery variant) | AgentTesla variant using FTP |
+| Published as | Snake KeyLogger | AgentTesla |
+| Variant | "VIP Recovery" stealer, stub 4.4 | FTP exfiltration |
 | Date | 2024-09-17 | 2024-12-04 |
-| File | `2024-09-17-Snake-KeyLogger-infection-FTP-exfil.pcap` | `2024-12-04-AgentTesla-variant-using-FTP.pcap` |
 | Size | 608,540 bytes | 56,400 bytes |
-| SHA-256 | `76dba22cfae5a32d3a948f01d282f8edcfe2a5fd90763ac5972658ff25a82a43` | `346c76a023ef2bc5e31fd913fbcfd4c62bb26e1c4beaf0ef28b4a76f59235fa0` |
 | Packets | 896 | 182 |
-| Duration | 112.8 s (20:06:53 - 20:08:46 UTC) | 1,212.5 s (21:20:56 - 21:41:08 UTC) |
+| Duration | 112.8 s | 1,212.5 s |
+| Window (UTC) | 20:06:53 - 20:08:46 | 21:20:56 - 21:41:08 |
+
+The two files, so you can check you have the same ones I analysed:
+
+- `2024-09-17-Snake-KeyLogger-infection-FTP-exfil.pcap` -
+  SHA-256 `76dba22cfae5a32d3a948f01d282f8edcfe2a5fd90763ac5972658ff25a82a43`
+- `2024-12-04-AgentTesla-variant-using-FTP.pcap` -
+  SHA-256 `346c76a023ef2bc5e31fd913fbcfd4c62bb26e1c4beaf0ef28b4a76f59235fa0`
 
 Both are from [malware-traffic-analysis.net](https://www.malware-traffic-analysis.net/2024/index.html),
 a site that publishes packet captures from real infections for training. The zip
