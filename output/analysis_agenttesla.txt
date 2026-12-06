@@ -1,0 +1,171 @@
+==============================================================================
+CAPTURE SUMMARY
+==============================================================================
+file            : 2024-12-04-AgentTesla-variant-using-FTP.pcap
+size            : 56,400 bytes
+sha256          : 346c76a023ef2bc5e31fd913fbcfd4c62bb26e1c4beaf0ef28b4a76f59235fa0
+packets         : 182
+first packet    : 21:20:56.211 UTC
+last packet     : 21:41:08.689 UTC
+duration        : 1212.5 s
+
+==============================================================================
+PROTOCOL MIX (packet counts)
+==============================================================================
+  TCP other         80   44.0%
+  FTP control       77   42.3%
+  TLS               19   10.4%
+  DNS                6    3.3%
+
+==============================================================================
+ENDPOINTS (packets sent or received)
+==============================================================================
+  10.12.4.101          182
+  192.254.225.136      157
+  172.67.74.152         19
+  10.12.4.1              6
+
+==============================================================================
+TCP CONVERSATIONS (packets / bytes on the wire)
+==============================================================================
+  10.12.4.101      <-> 192.254.225.136    157 pkts     47,949 bytes
+  10.12.4.101      <-> 172.67.74.152       19 pkts      4,941 bytes
+
+==============================================================================
+DNS
+==============================================================================
+  21:20:56.211  api.ipify.org                    -> 1:172.67.74.152, 1:104.26.12.205, 1:104.26.13.205
+  21:21:02.333  ftp.ercolina-usa.com             -> 5:ercolina-usa.com, 1:192.254.225.136
+  21:41:07.524  ftp.ercolina-usa.com             -> 5:ercolina-usa.com, 1:192.254.225.136
+
+==============================================================================
+HTTP (port 80)
+==============================================================================
+
+==============================================================================
+TLS (port 443) - server names and JA3 fingerprints
+==============================================================================
+
+  21:20:56.260  10.12.4.101 -> 172.67.74.152
+    SNI           : api.ipify.org
+    JA3           : 6a5d235ee78c6aede6a61448b4e9ff1e
+    client bytes  : 446   server bytes: 3,453
+    duration      : 100.39 s
+
+==============================================================================
+FTP (port 21) - control dialogue and file transfers
+==============================================================================
+
+  control channel 10.12.4.101 -> 192.254.225.136:21
+    21:21:02.690  S> 220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------
+    21:21:02.690  S> 220-You are user number 2 of 150 allowed.
+    21:21:02.690  S> 220-Local time is now 16:21. Server port: 21.
+    21:21:02.690  S> 220-IPv6 connections are also welcome on this server.
+    21:21:02.690  S> 220 You will be disconnected after 15 minutes of inactivity.
+    21:21:02.692  C> USER ben@ercolina-usa.com
+    21:21:02.769  S> 331 User ben@ercolina-usa.com OK. Password required
+    21:21:02.770  C> PASS [redacted, 12 characters]
+    21:21:02.961  S> 230 OK. Current restricted directory is /
+    21:21:02.962  C> OPTS utf8 on
+    21:21:03.046  S> 504 Unknown command
+    21:21:03.047  C> PWD
+    21:21:03.124  S> 257 "/" is your current location
+    21:21:03.124  C> TYPE I
+    21:21:03.200  S> 200 TYPE is now 8-bit binary
+    21:21:03.200  C> PASV
+    21:21:03.286  S> 227 Entering Passive Mode (192,254,225,136,181,153)
+    21:21:03.369  C> STOR PW_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_20_57.html
+    21:21:03.449  S> 150 Accepted data connection
+    21:21:03.537  S> 226-File successfully transferred
+    21:21:03.537  S> 226 0.087 seconds (measured here), 4.39 Kbytes per second
+    21:21:04.227  C> PASV
+    21:21:04.314  S> 227 Entering Passive Mode (192,254,225,136,147,201)
+    21:21:04.392  C> STOR CO_Chrome_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_03.txt
+    21:21:04.482  S> 150 Accepted data connection
+    21:21:04.664  S> 226-File successfully transferred
+    21:21:04.664  S> 226 0.184 seconds (measured here), 126.77 Kbytes per second
+    21:21:04.666  C> PASV
+    21:21:04.741  S> 227 Entering Passive Mode (192,254,225,136,175,147)
+    21:21:04.831  C> STOR CO_Edge Chromium_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_04.txt
+    21:21:04.910  S> 150 Accepted data connection
+    21:21:05.036  S> 226-File successfully transferred
+    21:21:05.036  S> 226 0.125 seconds (measured here), 90.09 Kbytes per second
+
+    data transfer (STOR) -> PW_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_20_57.html
+      bytes    : 392
+      sha256   : 7e07ac68aab2ec158372cb0fe2653fd5b3bf2352540e602a5dd608c8b3a8b07f
+      duration : 0.249 s
+      saved    : /tmp/raw_agent/PW_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_20_57.html
+
+    data transfer (STOR) -> CO_Chrome_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_03.txt
+      bytes    : 23,904
+      sha256   : c29f3c04deb44b33e102a8e43a7d3bd9fe4eef271724489a01345560b12b3a50
+      duration : 0.35 s
+      saved    : /tmp/raw_agent/CO_Chrome_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_03.txt
+
+    data transfer (STOR) -> CO_Edge Chromium_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_04.txt
+      bytes    : 11,559
+      sha256   : 07c6dd506d53b1373a10f07591ffe48d1c065f68535576dab61b7cde05e9f6f6
+      duration : 0.297 s
+      saved    : /tmp/raw_agent/CO_Edge Chromium_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_04.txt
+
+  control channel 10.12.4.101 -> 192.254.225.136:21
+    21:41:07.760  S> 220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------
+    21:41:07.760  S> 220-You are user number 5 of 150 allowed.
+    21:41:07.760  S> 220-Local time is now 16:41. Server port: 21.
+    21:41:07.760  S> 220-IPv6 connections are also welcome on this server.
+    21:41:07.760  S> 220 You will be disconnected after 15 minutes of inactivity.
+    21:41:07.760  C> USER ben@ercolina-usa.com
+    21:41:07.845  S> 331 User ben@ercolina-usa.com OK. Password required
+    21:41:07.845  C> PASS [redacted, 12 characters]
+    21:41:08.025  S> 230 OK. Current restricted directory is /
+    21:41:08.025  C> OPTS utf8 on
+    21:41:08.100  S> 504 Unknown command
+    21:41:08.101  C> PWD
+    21:41:08.180  S> 257 "/" is your current location
+    21:41:08.180  C> TYPE I
+    21:41:08.266  S> 200 TYPE is now 8-bit binary
+    21:41:08.266  C> PASV
+    21:41:08.360  S> 227 Entering Passive Mode (192,254,225,136,189,80)
+    21:41:08.461  C> STOR KL_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_41_04.html
+    21:41:08.539  S> 150 Accepted data connection
+    21:41:08.636  S> 226-File successfully transferred
+    21:41:08.636  S> 226 0.088 seconds (measured here), 15.88 Kbytes per second
+
+    data transfer (STOR) -> KL_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_41_04.html
+      bytes    : 1,434
+      sha256   : f4c2de6a14be29be31e6f975491278c06e789851f680af0c8df3fab29f84e66f
+      duration : 0.276 s
+      saved    : /tmp/raw_agent/KL_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_41_04.html
+
+==============================================================================
+CONNECTION CADENCE (sessions the victim opened to each server)
+==============================================================================
+  172.67.74.152      1 session(s)  first 21:20:56.260  last 21:20:56.260
+  192.254.225.136    2 session(s)  first 21:21:02.528  last 21:41:07.581
+
+==============================================================================
+INDICATORS EXTRACTED FROM THE CAPTURE
+==============================================================================
+  external_ips:
+    - 192.254.225.136
+  domains:
+    - api.ipify.org
+    - ftp.ercolina-usa.com
+  http_user_agents:
+  tls_sni:
+    - api.ipify.org
+  ja3_hashes:
+    - 6a5d235ee78c6aede6a61448b4e9ff1e
+  ftp_files:
+    - CO_Chrome_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_03.txt
+    - CO_Edge Chromium_Default.txt_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_21_04.txt
+    - KL_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_41_04.html
+    - PW_gary.strickman-DESKTOP-VJCRXEB_2024_12_04_21_20_57.html
+  ftp_credentials:
+    - USER ben@ercolina-usa.com
+    - PASS [redacted, 12 characters]
+    - USER ben@ercolina-usa.com
+    - PASS [redacted, 12 characters]
+
+JSON summary written to /tmp/raw_agent/summary.json
